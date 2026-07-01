@@ -1,0 +1,212 @@
+/* --- GENERAL RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: black;
+}
+
+/* --- REUSABLE SIMPLE LAYOUT CLASSES --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto; /* Centers content on the screen */
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 60px 0; /* Creates equal spacing at top and bottom of sections */
+    text-align: center;
+}
+
+.gray-bg {
+    background-color: lightgray; /* Very light gray background */
+}
+
+.white-bg {
+    background-color: whitesmoke;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: black;
+}
+
+/* --- THE ROW AND 3-COLUMN SYSTEM --- */
+/* This makes boxes sit next to each other on big screens */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.column-3 {
+    flex: 1; /* Automatically shared size */
+    margin: 10px;
+    min-width: 280px; /* Forces cards to wrap gracefully onto new lines on mobile devices */
+}
+
+.box {
+    border: 1px solid whitesmoke;
+    padding: 25px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+/* --- 1. NAVBAR --- */
+.navbar {
+    position: sticky;
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-bottom: 1px solid #eeeeee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #2c3e50;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #555555;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: #ff5722; /* Changes color to orange when hovering */
+}
+
+.navbar nav .contact-btn {
+    background-color: #ff5722;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.navbar nav .contact-btn:hover {
+    background-color: #e64a19;
+}
+
+/* --- 2. HERO SECTION --- */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ff5722;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #e64a19;
+}
+
+/* --- 5. GALLERY IMAGES --- */
+.gallery-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Keeps image from looking stretched */
+    border-radius: 6px;
+}
+
+/* --- 7. PRICING TABLE --- */
+.price-box {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff5722;
+    margin: 15px 0;
+}
+
+/* Highlight the mid-tier option */
+.active-price {
+    border: 2px solid #ff5722;
+    background-color: #fff9f6;
+}
+
+/* --- 8. CONTACT FORM --- */
+form {
+    text-align: left;
+    background-color: white;
+    padding: 30px;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #1a252f;
+}
+
+/* --- 9. FOOTER --- */
+.footer {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
